@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#36ffc4",
+              "error": "#ba1a1a",
+              "surface": "#f8f9ff",
+              "on-surface-variant": "#3a4a43",
+              "on-background": "#0b1c30",
+              "surface-container-low": "#eff4ff",
+              "tertiary-fixed-dim": "#96d93e",
+              "outline-variant": "#b9cbc1",
+              "tertiary": "#416900",
+              "on-primary-fixed": "#002116",
+              "background": "#f8f9ff",
+              "secondary-fixed": "#d6e3ff",
+              "tertiary-fixed": "#b1f659",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#00513c",
+              "secondary": "#505f79",
+              "on-secondary-fixed": "#0c1c33",
+              "on-error-container": "#93000a",
+              "tertiary-container": "#b0f557",
+              "on-secondary-fixed-variant": "#394760",
+              "outline": "#6a7b72",
+              "primary-fixed-dim": "#00e1ab",
+              "inverse-primary": "#00e1ab",
+              "surface-container-high": "#dce9ff",
+              "inverse-surface": "#213145",
+              "surface-tint": "#006c50",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-primary-container": "#007255",
+              "surface-container": "#e5eeff",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#54637e",
+              "on-tertiary-container": "#446f00",
+              "surface-container-highest": "#d3e4fe",
+              "primary-container": "#00ffc2",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#102000",
+              "secondary-fixed-dim": "#b8c7e5",
+              "secondary-container": "#d1e0ff",
+              "primary": "#006c50",
+              "surface-dim": "#cbdbf5",
+              "inverse-on-surface": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#2f4f00",
+              "surface-variant": "#d3e4fe",
+              "on-surface": "#0b1c30",
+              "surface-bright": "#f8f9ff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .prism-gradient-btn {
+            background: linear-gradient(135deg, #006C50 0%, #00E1AB 100%);
+        }
+        .vibrant-green-gradient {
+            background: linear-gradient(135deg, #006C50 0%, #00E1AB 50%, #B1F659 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+            .industrial-glow { box-shadow: 0 4px 20px rgba(0, 225, 171, 0.15); }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-slate-900 dark:text-slate-50">
+            <a href="index.html" class="hover:text-primary transition-colors">Brandon Grissom’s Grand Prisms</a>
+        </div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center space-gap-8 gap-8">
+<a class="text-emerald-600 dark:text-emerald-400 border-b-2 border-emerald-500 pb-1 font-['Inter'] font-bold tracking-tight" href="solutions.html">Solutions</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-emerald-500 transition-colors font-['Inter'] font-bold tracking-tight hover:scale-105 transition-transform duration-200" href="products.html">Products</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-emerald-500 transition-colors font-['Inter'] font-bold tracking-tight hover:scale-105 transition-transform duration-200" href="about.html">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-emerald-500 transition-colors font-['Inter'] font-bold tracking-tight hover:scale-105 transition-transform duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="prism-gradient-btn text-white px-6 py-2.5 rounded-lg font-bold hover:scale-105 transition-transform duration-200 active:scale-95">
+                Consultation
+            </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 px-8 overflow-hidden min-h-[921px] flex items-center">
+<div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10 text-center lg:text-left">
+<span class="label-md uppercase tracking-[0.2em] text-primary font-bold mb-4 block">SCADA Compliance &amp; Optimization</span>
+<h1 class="text-6xl md:text-7xl font-bold text-on-background tracking-tighter leading-none mb-8">
+                    The Prismatic System
+                </h1>
+<p class="text-lg text-secondary leading-relaxed mb-10 max-w-xl">
+                    High-fidelity industrial intelligence designed for the modern analyst. Visualize the invisible with precision-engineered SCADA overlays and real-time refraction analytics.
+                </p>
+<div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+<button class="bg-primary-container text-on-primary-fixed px-8 py-4 rounded-lg font-bold hover:scale-[1.02] transition-all shadow-xl shadow-primary-container/20">
+                        Schedule Demo
+                    </button>
+<button class="border border-outline-variant/30 text-primary px-8 py-4 rounded-lg font-bold hover:bg-surface-container-low transition-all">
+                        Initiate Consultation
+                    </button>
+</div>
+</div>
+<!-- Glassmorphic Dashboard -->
+<div class="relative z-10">
+<div class="glass-panel border border-white/40 rounded-3xl p-8 shadow-2xl relative overflow-hidden">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h3 class="text-sm font-bold text-on-surface-variant/60 uppercase tracking-widest">Global Telemetry</h3>
+<p class="text-2xl font-bold">Active Nodes: 1,240</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-6 mb-8">
+<div class="bg-white/40 rounded-2xl p-6 border border-white/20">
+<p class="text-sm text-secondary font-medium">Lumen Output</p>
+<p class="text-4xl font-extrabold text-primary">4,200 <span class="text-lg font-normal">LUX</span></p>
+<div class="mt-2 h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[85%]"></div>
+</div>
+</div>
+<div class="bg-white/40 rounded-2xl p-6 border border-white/20">
+<p class="text-sm text-secondary font-medium">System Health</p>
+<p class="text-4xl font-extrabold text-primary">99.8 <span class="text-lg font-normal">%</span></p>
+<div class="mt-2 h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary-fixed-dim h-full w-[99%]"></div>
+</div>
+</div>
+</div>
+<div class="h-48 relative border-t border-white/20 pt-6">
+<div class="flex justify-between text-xs text-secondary mb-4">
+<span>Real-time Refraction Flux</span>
+<span class="text-primary font-bold">LIVE</span>
+</div>
+<svg class="w-full h-full" viewbox="0 0 400 100">
+<path class="chart-line" d="M0,80 Q50,20 100,50 T200,30 T300,70 T400,20" fill="none" stroke="#00FFC2" stroke-width="3"></path>
+<path d="M0,80 Q50,20 100,50 T200,30 T300,70 T400,20 V100 H0 Z" fill="url(#prism-grad)" opacity="0.1"></path>
+<defs>
+<lineargradient id="prism-grad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00FFC2"></stop>
+<stop offset="100%" stop-color="transparent"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary-container/20 blur-[100px] rounded-full -z-10"></div>
+<div class="absolute -bottom-20 -left-20 w-64 h-64 bg-primary/20 blur-[100px] rounded-full -z-10"></div>
+</div>
+</div>
+</section>
+<!-- Industry Grid -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold tracking-tight mb-4">Industry-Specific Deployments</h2>
+<p class="text-secondary max-w-2xl mx-auto">Scalable solutions across the most demanding industrial sectors.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Utilities -->
+<div class="bg-surface-container-lowest p-10 rounded-xl hover:scale-105 transition-transform duration-300 shadow-sm">
+<div class="mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">ev_station</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Utilities</h3>
+<p class="text-secondary text-sm leading-relaxed">Grid stability monitoring and predictive load balancing via prismatic analysis.</p>
+</div>
+<!-- Telecoms -->
+<div class="bg-surface-container-lowest p-10 rounded-xl hover:scale-105 transition-transform duration-300 shadow-sm">
+<div class="mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">settings_input_antenna</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Telecoms</h3>
+<p class="text-secondary text-sm leading-relaxed">Optimization of high-frequency signal propagation in complex urban environments.</p>
+</div>
+<!-- Green Energy -->
+<div class="bg-surface-container-lowest p-10 rounded-xl hover:scale-105 transition-transform duration-300 shadow-sm">
+<div class="mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">solar_power</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Green Energy</h3>
+<p class="text-secondary text-sm leading-relaxed">Maximizing photovoltaic capture rates through real-time spectral adjustment.</p>
+</div>
+<!-- Retail -->
+<div class="bg-surface-container-lowest p-10 rounded-xl hover:scale-105 transition-transform duration-300 shadow-sm">
+<div class="mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">storefront</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Retail</h3>
+<p class="text-secondary text-sm leading-relaxed">Luminous environmental design to enhance consumer engagement and store dwell-time.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Efficiency Gain Section -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-20 items-center">
+<div class="flex-1 order-2 lg:order-1">
+<div class="relative bg-on-background p-1 rounded-2xl overflow-hidden">
+<div class="bg-on-background p-8 rounded-xl border border-white/10">
+<div class="flex items-center justify-between mb-8">
+<h4 class="text-white font-bold">Refraction Index Analysis</h4>
+<div class="flex gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+</div>
+</div>
+<div class="space-y-6">
+<div class="relative pt-1">
+<div class="flex mb-2 items-center justify-between">
+<span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-primary-container bg-primary/20">Efficiency Shift</span>
+<span class="text-xs font-semibold inline-block text-primary-container">+34.2%</span>
+</div>
+<div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-white/10">
+<div class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-primary-container" style="width:75%"></div>
+</div>
+</div>
+<div class="grid grid-cols-6 items-end gap-2 h-32">
+<div class="bg-primary/40 h-[40%] rounded-t-sm"></div>
+<div class="bg-primary/50 h-[60%] rounded-t-sm"></div>
+<div class="bg-primary/60 h-[50%] rounded-t-sm"></div>
+<div class="bg-primary/70 h-[80%] rounded-t-sm"></div>
+<div class="bg-primary-container h-[95%] rounded-t-sm"></div>
+<div class="bg-primary-container h-[90%] rounded-t-sm"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 order-1 lg:order-2">
+<h2 class="text-4xl font-bold tracking-tight mb-6">Optimized Visual Telemetry</h2>
+<p class="text-lg text-secondary leading-relaxed mb-8">
+                    Our proprietary refraction indexing allows SCADA systems to interpret data with 99% accuracy. We transform raw industrial streams into high-resolution visual insights, reducing decision latency by over 400ms.
+                </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Sub-millisecond data synchronization</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Prismatic color-coding for priority events</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Direct PLC-to-Visualization integration</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Case Study Section -->
+<section class="py-24 px-8 bg-surface-container-highest">
+<div class="max-w-7xl mx-auto bg-white rounded-3xl overflow-hidden shadow-xl flex flex-col md:flex-row">
+<div class="md:w-1/2 relative h-80 md:h-auto">
+<img alt="Industrial Engineer monitoring systems" class="absolute inset-0 w-full h-full object-cover" data-alt="Industrial technician using a high tech tablet in a factory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASK5d8G24wzHTNmSzIeaqe5wMpIT1d44wpCQoOG5-TmrGfw70SbGoa0ClBzlvqZLmrUK5xqqqY-5HQ3fzDecZqNl_-w8qh9QFZjomkVxsWe502PajlBcRTFv6ukT8nEaPuwXwu02HsPq-jtbNt6Hi7CTGDJrSPZObQWRct3y5xY9uEXbz6fFPXWc9zdfm5Ed8mjF2i8hyuQRhA8_eNK-WIUKixhCe4VUU56iyMT83_LGsHGf0_RSUEiHJVFffKauHv4dLgSfzOAvQ"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-overlay"></div>
+</div>
+<div class="md:w-1/2 p-12 md:p-16 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary-container text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Case Study: Success</span>
+</div>
+<h3 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">Visualizing the Invisible Stream</h3>
+<p class="text-secondary leading-relaxed mb-8">
+                    How 'Lumina Grid' utilized Brandon Grissom’s Grand Prisms to identify $2M in annual energy leakage within their regional transmission network by visualizing spectral shifts in real-time.
+                </p>
+<div class="border-l-4 border-primary-container pl-6 py-2 mb-10">
+<p class="italic text-on-surface-variant">"The level of clarity we've achieved with the Prismatic SCADA overlay is revolutionary. We are seeing data we didn't know existed."</p>
+<p class="mt-4 font-bold">— Director of Infrastructure, Lumina Grid</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                    Read the full study <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 px-8 text-center bg-primary overflow-hidden relative">
+<!-- Abstract patterns -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 left-0 w-96 h-96 bg-primary-container blur-3xl rounded-full"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-primary-container blur-3xl rounded-full"></div>
+</div>
+<div class="max-w-4xl mx-auto relative z-10">
+<h2 class="text-4xl md:text-6xl font-extrabold text-white tracking-tighter mb-8 leading-tight">
+                Ready to illuminate your industrial operations?
+            </h2>
+<p class="text-white/70 text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
+                Join the industry leaders leveraging Grand Prisms for unparalleled SCADA precision and operational efficiency.
+            </p>
+<div class="flex flex-wrap gap-4 justify-center">
+<button class="bg-primary-container text-on-primary-fixed px-10 py-5 rounded-lg font-bold text-lg hover:scale-105 transition-all shadow-2xl">
+                    Initiate Consultation
+                </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-5 rounded-lg font-bold text-lg hover:bg-white/20 transition-all">
+                    View Hardware Specs
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8 border-t border-slate-100 dark:border-slate-900">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold text-slate-400 dark:text-slate-600 mb-6">
+                Brandon Grissom’s Grand Prisms
+            </div>
+<p class="font-['Inter'] text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+                Leading the world in refractive industrial intelligence and SCADA-integrated optics.
+            </p>
+</div>
+<div>
+<h4 class="font-bold text-on-background mb-4">Solutions</h4>
+<ul class="space-y-2">
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Industrial Optics</a></li>
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Refractive Analysis</a></li>
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Network Density</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-background mb-4">Resources</h4>
+<ul class="space-y-2">
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Support</a></li>
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">SCADA Compliance</a></li>
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Documentation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-background mb-4">Legal</h4>
+<ul class="space-y-2">
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Privacy</a></li>
+<li><a class="font-['Inter'] text-sm text-slate-500 hover:text-emerald-500 hover:underline transition-all" href="#">Terms</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-['Inter'] text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+            © 2024 Brandon Grissom’s Grand Prisms. All rights reserved.
+        </p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors" data-icon="language">language</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
